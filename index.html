@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>F1TV Portal — Формула-1 як HLTV</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="logo" href="#home"><span class="logo-box">F1</span><span class="logo-text">TV<em>PORTAL</em></span></a>
+      <div class="search-wrap">
+        <input id="search" type="text" placeholder="Пошук пілота чи команди…" autocomplete="off">
+        <div id="searchDrop" class="search-drop" hidden></div>
+      </div>
+      <div class="top-matches" id="topbar-center"></div>
+      <button id="themeBtn" title="Переключити тему"></button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar left" id="leftbar"></aside>
+
+    <main class="content">
+      <nav class="tabs" id="tabs">
+        <a href="#home" data-view="home">Головна</a>
+        <a href="#drivers" data-view="drivers">Пілоти</a>
+        <a href="#constructors" data-view="constructors">Конструктори</a>
+        <a href="#teams" data-view="teams">Команди</a>
+        <a href="#quali" data-view="quali">Кваліфікації</a>
+        <a href="#schedule" data-view="schedule">Календар</a>
+      </nav>
+      <div id="app"></div>
+    </main>
+
+    <aside class="sidebar right" id="rightbar"></aside>
+  </div>
+
+  <footer>
+    <div class="footer-inner">
+      F1TV Portal — неофіційний фанатський портал. Дані: <a href="https://api.jolpi.ca/ergast/" target="_blank" rel="noopener">Jolpica-Ergast API</a> · фото: OpenF1 / Formula1
+    </div>
+  </footer>
+
+  <script src="js/api.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
